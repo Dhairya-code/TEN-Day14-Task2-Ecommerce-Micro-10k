@@ -1,0 +1,8 @@
+{
+  "storeName": "NovaCart Studio",
+  "port": 3016,
+  "totalRecords": 10000,
+  "pageSize": 24,
+  "toastDurationMs": 2600,
+  "maxMessageLength": 120
+}
